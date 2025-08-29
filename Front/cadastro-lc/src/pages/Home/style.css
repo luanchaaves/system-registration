@@ -1,0 +1,75 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 100px;
+}
+h1 {
+  color: white;
+  font-size: 28px;
+  justify-content: center;
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  background-color: transparent;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  border-radius: 10px;
+  max-width: 50%;
+  width: 400px;
+  margin-bottom: 20px;
+}
+
+& button {
+  border-radius: 30px;
+  background-color: #9279cf;
+  height: 40px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  color: white;
+  font-size: 14px;
+}
+
+& button:hover {
+  background-color: #c21a14;
+  color: white;
+  transition: 0.3s;
+}
+
+& input {
+  border: 1px solid #f1f1f1;
+  border-radius: 30px;
+  height: 40px;
+  background-color: #ffffff;
+  color: rgb(75, 75, 75);
+  font-size: 16px;
+  padding-left: 10px;
+  outline: none;
+}
+
+.card {
+  display: flex;
+  justify-content: space-between;
+  background-color: #9279cf;
+  margin: 10px;
+  padding: 10px;
+  width: 400px;
+  border-radius: 10px;
+}
+
+& p {
+  color: white;
+  font-weight: bold;
+
+  & span {
+    font-weight: normal;
+  }
+}
